@@ -1,4 +1,9 @@
 <div align="center">
+  <img src="docs/assets/logo.svg" alt="inode logo: an index node joined to the three blocks it points at" width="96">
+  <h1>inode</h1>
+</div>
+
+<div align="center">
   <img src="docs/assets/demo.gif" alt="Terminal recording: inode add saves the command for rotating staging database credentials and marks it sensitive; inode get answers a plain-English question and lists the stored command as its source" width="100%">
 </div>
 
